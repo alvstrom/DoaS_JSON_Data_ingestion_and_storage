@@ -1,0 +1,36 @@
+{
+  "Sale": [
+    {
+      "SalesMan": "Jenny",
+      "CustomerName": {
+        "title": "Mr",
+        "first": "Alexander",
+        "last": "Hart"
+      },
+      "CustomerAddress": {
+        "street": {
+          "number": 3603,
+          "name": "Henry Street"
+        },
+        "city": "Helsinki",
+        "state": "Uusimaa",
+        "country": "Finland",
+        "postcode": "0088",
+        "coordinates": {
+          "latitude": "-3.7209",
+          "longitude": "-141.2083"
+        },
+        "WhatSold": {
+          "Product": "Keyboard",
+          "quantity": 3000,
+          "UnitPrice": 60
+        }
+      },
+      "email": "alexander.hart@example.com",
+      "Age": 35,
+      "DateOfBirth": "29-Feb-1990",
+      "phone": "071-989-0175",
+      "cell": "081-064-9679"
+    }
+  ]
+}
